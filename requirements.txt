@@ -6,3 +6,6 @@ langchain_text_splitters
 faiss-cpu
 langchain_huggingface
 sentence_transformers
+numpy
+pandas
+matplotlib
